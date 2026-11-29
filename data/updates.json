@@ -1,7 +1,37 @@
 {
   "mode": "automatic",
-  "updated_at": "2026-11-28T15:31:31+00:00",
+  "updated_at": "2026-11-29T15:33:16+00:00",
   "items": [
+    {
+      "id": "4c9772646a778ee8a5b64143",
+      "title": "Cambio detectado: EMVIALSA · convocatorias",
+      "source": "EMVIALSA · convocatorias",
+      "area": "Alcobendas",
+      "kind": "Cambio de web",
+      "date": "2026-11-29",
+      "url": "https://emvialsa.org/acceso-a-la-vivienda/inscripciones",
+      "summary": "El contenido público de la página ha cambiado. No confirma nuevas plazas: revisa los detalles en la fuente."
+    },
+    {
+      "id": "4e7db9c71f81cdd8de3408c0",
+      "title": "Cambio detectado: EMVIALSA · noticias",
+      "source": "EMVIALSA · noticias",
+      "area": "Alcobendas",
+      "kind": "Cambio de web",
+      "date": "2026-11-29",
+      "url": "https://emvialsa.org/",
+      "summary": "El contenido público de la página ha cambiado. No confirma nuevas plazas: revisa los detalles en la fuente."
+    },
+    {
+      "id": "3b8ff01fc5fb186526b59054",
+      "title": "Cambio detectado: Valgrande · web oficial",
+      "source": "Valgrande · web oficial",
+      "area": "Valgrande",
+      "kind": "Cambio de web",
+      "date": "2026-11-29",
+      "url": "https://valgrandealcobendas.es/",
+      "summary": "El contenido público de la página ha cambiado. No confirma nuevas plazas: revisa los detalles en la fuente."
+    },
     {
       "id": "fafda39a3f96e577f4a165f3",
       "title": "Avanza la construcción de 7.138 viviendas en ‘Madrid Nuevo Norte’ - Cadena SER",
@@ -41,16 +71,6 @@
       "date": "2026-11-21",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNV25zTXJ0WWFpLTdUY0ViWGFKOGRFVVV6ZF91c250aW9QNWZKbWdneEFoTmRsazZMU2pjV1BKUVhxQm11MkFQOE01WHc1Z3RfeURvRGZkM2FyYzZ2eHNfMUZ3Y0cxUVlrTzNPYTJ3SDNMMThQUVg1VERYTnJVMGp6RTJJVQ?oc=5",
       "summary": "Titular detectado automáticamente. Confirma su contenido y cualquier plazo en la fuente original."
-    },
-    {
-      "id": "6f48d4fd01fdb098c2886f28",
-      "title": "Cambio detectado: Valgrande · web oficial",
-      "source": "Valgrande · web oficial",
-      "area": "Valgrande",
-      "kind": "Cambio de web",
-      "date": "2026-11-20",
-      "url": "https://valgrandealcobendas.es/",
-      "summary": "El contenido público de la página ha cambiado. No confirma nuevas plazas: revisa los detalles en la fuente."
     },
     {
       "id": "696b9b499643e91db8aaf275",
@@ -181,26 +201,6 @@
       "date": "2026-11-16",
       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOYmJaUVhMQklqcTNsVjZzYkcwVlNwc0s1aVhhd01mRDk3OThnbDhSNkVENkstYURXTlVPMExxekU2SElJQWFzTlNsMU5DNWJZOUlEaTM5TUh3VUtjNGJNQThrdkdTb1FqR2JUS3I2VlpnR2NOa3R3MF94N2JuZnF3aEJ5WEZFSEpLa1VBZXBRV2VaZnZHdGJNRVBuX2tEeGhibC1nNlVWTld2dGJsa1ExR1hhS2dBOUFXWktncnQ3N0JJeG8tX3hseDNaZ0Q2amEwZG85TFFGODdLbmNhbWJhVnBaTUh6cnZKQlVFb3hiUEFqSU1W0gGIAkFVX3lxTE1xRWQ0Z0hlVEprYkRGb3JfWGV0VGZSQ2YtYnpVN1pDWGl0bzN5WWpuN0FwbmZiQmxCVEhSd3RJc29yU3B5eE5HU3ZNc0FPblpOZGxpbzdCMFh6dDhnay1EVzVrRmtUcTZwa0ZpbHRkVGZraGlVcHk2X1VRZ2pILVN1MEN5YTUtaE5tZFA4TDZmTzJ6VVB1VC1jTjZITHpueXlNOWpEOHU1Q3JrUDM1TGRROFJYenNuTHoteU1sTEQ0aG12RGZ3SC1rTWF2czA0ZDZsWDVHTVFMRFRfNWxwUHZhc3k5aXpZZFhvWDR5VFQtWF9uNUFPUHlNQlRBZ1EzMEpFUURLd2wtZA?oc=5",
       "summary": "Titular detectado automáticamente. Confirma su contenido y cualquier plazo en la fuente original."
-    },
-    {
-      "id": "4c9772646a778ee8a5b64143",
-      "title": "Cambio detectado: EMVIALSA · convocatorias",
-      "source": "EMVIALSA · convocatorias",
-      "area": "Alcobendas",
-      "kind": "Cambio de web",
-      "date": "2026-11-14",
-      "url": "https://emvialsa.org/acceso-a-la-vivienda/inscripciones",
-      "summary": "El contenido público de la página ha cambiado. No confirma nuevas plazas: revisa los detalles en la fuente."
-    },
-    {
-      "id": "4e7db9c71f81cdd8de3408c0",
-      "title": "Cambio detectado: EMVIALSA · noticias",
-      "source": "EMVIALSA · noticias",
-      "area": "Alcobendas",
-      "kind": "Cambio de web",
-      "date": "2026-11-14",
-      "url": "https://emvialsa.org/",
-      "summary": "El contenido público de la página ha cambiado. No confirma nuevas plazas: revisa los detalles en la fuente."
     },
     {
       "id": "061046c9e1b2b81f37baa15e",
