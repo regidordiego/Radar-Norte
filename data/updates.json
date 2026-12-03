@@ -1,6 +1,6 @@
 {
   "mode": "automatic",
-  "updated_at": "2026-12-02T02:28:20+00:00",
+  "updated_at": "2026-12-03T07:19:47+00:00",
   "items": [
     {
       "id": "47d4cf25026ea62623764900",
@@ -573,6 +573,6 @@
       "summary": "Titular detectado automáticamente. Confirma su contenido y cualquier plazo en la fuente original."
     }
   ],
-  "sources_ok": 11,
+  "sources_ok": 10,
   "sources_total": 12
 }
