@@ -1,7 +1,27 @@
 {
   "mode": "automatic",
-  "updated_at": "2026-12-08T18:25:22+00:00",
+  "updated_at": "2026-12-09T20:58:01+00:00",
   "items": [
+    {
+      "id": "32f917dd3c564be2646d919c",
+      "title": "Cambio detectado: Valgrande · web oficial",
+      "source": "Valgrande · web oficial",
+      "area": "Valgrande",
+      "kind": "Cambio de web",
+      "date": "2026-12-09",
+      "url": "https://valgrandealcobendas.es/",
+      "summary": "El contenido público de la página ha cambiado. No confirma nuevas plazas: revisa los detalles en la fuente."
+    },
+    {
+      "id": "2b9979cf60f33f0bbf4fbef8",
+      "title": "Los 5 millones en propuestas del PSOE que el PP rechazó para los presupuestos de Alcobendas de 2027 - Madrid Norte 24 horas",
+      "source": "Madrid Norte 24 horas",
+      "area": "Valgrande",
+      "kind": "Noticia",
+      "date": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSG00bjdrbHZ1dXpWRkNMLVYxZGxQUWNMSFY4b2dmRTduODA1VWVVUjY1c21ad0w4R3NFVktKVUExTTk4NGppZy1HWHhRRnE5R1hrQjdQM2M0Uml5YWhUZHMxeG9LVHZydi1UcDhlVDgxUk82TUw0djJTNkE3Ty1JQU5FSk1NamVfTUpINzA3ZXVaVFlLUHVJOGYzdWllcjdhYUN2VjhWNldGZmY0by13b0d1cUx4eVBtZzdWTjM1YjVROXFYYlRHMDFxaUtPa2s3dUVFZWdqaVUwUdIB3wFBVV95cUxOcEIwVWlZZTRCTzNRVkt3aFo1X0Ftb1E1d2NSemZTMERqTGZfZUs2TFZWZXVla3FuMFUyQ2V2TFQ3ZUZienFiUG5FSEpsNm9OMFgycXhWZUdYVkpmSUxRd01UVnhoa0tLMFYzYzVYSmNJcXQzQVpuYm5sZHV2aGxpRTFXZE1SN3E3QVJleHA0TWxqeDJiVnRzT3JReG9haG1tVG1icldITDJRNGtvVXZhbVdqcktqUTBpVk9nSktLdGdLQzhSV0xyX2V0MW80MnozNS02eFFPTWI4RzNlSjZN?oc=5",
+      "summary": "Titular detectado automáticamente. Confirma su contenido y cualquier plazo en la fuente original."
+    },
     {
       "id": "cc0b9970371ed965447f464f",
       "title": "Convenio Aarhus: dos casos que explican por qué importa la información pública - Aquí Madrid",
@@ -60,16 +80,6 @@
       "kind": "Cambio de web",
       "date": "2026-11-30",
       "url": "https://emvialsa.org/",
-      "summary": "El contenido público de la página ha cambiado. No confirma nuevas plazas: revisa los detalles en la fuente."
-    },
-    {
-      "id": "6f48d4fd01fdb098c2886f28",
-      "title": "Cambio detectado: Valgrande · web oficial",
-      "source": "Valgrande · web oficial",
-      "area": "Valgrande",
-      "kind": "Cambio de web",
-      "date": "2026-11-30",
-      "url": "https://valgrandealcobendas.es/",
       "summary": "El contenido público de la página ha cambiado. No confirma nuevas plazas: revisa los detalles en la fuente."
     },
     {
@@ -390,56 +400,6 @@
       "kind": "Noticia",
       "date": "2026-11-11",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSVZOYk5aNVhuQWkxM3lKSkpiVzdfZUdldld1RTI2eU9DU2tUQ0xIcHZKOG1xd2h3QVBFVnpSSFR3T1FsT0sxVlIzVWpJTDFhclQ0VnhZbGV0bVV4SnJaa1QzN0NyVHh0YXZPZWQyNkQyaW9sdHJQY1FTNzJrTk95NS05U25zakZrUFlJT0ZxTy1xYmJ6bFJJbzg1VUhoY005d3lrTlJBUnhUbWFURlE4ZUhwRTdsQVRFUU4yQlg2NzBsMUt0bnZSM1lLc3J2YURjbHk00gHYAUFVX3lxTE9BZjY1TWxqTG9HS2w4TXU0a01hdDFIUVZjN2RJaHZsRGhwWW9pOHFsTWJKclZrRmtNRzE1Q1VRbEljb0lxVkwtY3BFUE90aTgyc01CRDB6YU40N29URm1DOTRNTkhkZG9yWUFpLVBmWnV5d0poTHVIdWN6Yl8xNTlGMVMyNHBtbGRsUXA0WWhIZGc2bTR3akNReDZvcmd5VUtaUHpHM1FIZTExdFhBcEpQbGdPbl9SaUx6aWVhcHhTRXhaTXdhZTdfemxvMmNTbTRkbTJPUkh2dw?oc=5",
-      "summary": "Titular detectado automáticamente. Confirma su contenido y cualquier plazo en la fuente original."
-    },
-    {
-      "id": "seed-emvialsa-inscripciones",
-      "title": "Consulta las convocatorias y plazos de EMVIALSA",
-      "source": "EMVIALSA · registro oficial",
-      "area": "Alcobendas",
-      "kind": "Noticia",
-      "date": "2026-11-10",
-      "url": "https://emvialsa.org/acceso-a-la-vivienda/inscripciones",
-      "summary": "Referencia de inicio: esta tarjeta no significa una convocatoria nueva."
-    },
-    {
-      "id": "4738586169461aab3a9450b3",
-      "title": "El pleno del mes de noviembre de Alcobendas aprobará la reparcelación del proyecto urbanístico Valgrande - Madrid Norte 24 horas",
-      "source": "Madrid Norte 24 horas",
-      "area": "Valgrande",
-      "kind": "Noticia",
-      "date": "2026-11-10",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTHdicGk4NVNydm16eHRBb0toZkdGSkdWcldPTnFnN1R2RmVhdEoxV3d0cWc0aEdBLUlEb3ZuaXhGVzlQVHdIYVBqdHg4UjNUUXdwTWpfMGVQNTBfOFBqTk1rQlBiZWhfYmdIOXl5MUttNTVwTFpETjZiTHFEQ3hwS1FyNk1JS2Y0cFlqbVhYYndDOHg4NlptbHMyVDBaTzIyV2FhTjlGWUdZNnpoYnljS2EyWGhLSWQ0cjhQN05rOWdmbHNVdEF4cTBfZEFmVGdfQUV0azl1UlhOWXRKcGNWcGJQQllpa1ExQVI5U9IB8gFBVV95cUxPdlFRdm55eDk1UWRSVk5icncxUXZDSktxRExhYnJWTVBiVi1tMGVWRVpsN2xfamcwcC1weUx0YzNoN0xJU0tGNDloN3hvR1d2WVMweDNFYVNkMkZtTXlEbDNDdWd4VVlCX2p0U3hzSUlOVkN4S1p2ZXc5aHZmaUp2TEx2YUVVTnQzTmg4ejFROTJMODh6WmRkRnNQLTRXQU4tYnRtbDBGOWFGNEdHT05xeE9kOUpBdXJaMmV2S0xabXo3MHVPek4ydTJfeU5tc1ZPSVNHRmtULUtYY2dkQ0ZNdTdPU1ZxWGNXTTVFVjh3OEw1QQ?oc=5",
-      "summary": "Titular detectado automáticamente. Confirma su contenido y cualquier plazo en la fuente original."
-    },
-    {
-      "id": "dc6041d9f930e63868259288",
-      "title": "Alcobendas da un nuevo paso para construir 8.600 viviendas en Valgrande: las obras podrían empezar en 2027 - Madrid365",
-      "source": "Madrid365",
-      "area": "Valgrande",
-      "kind": "Noticia",
-      "date": "2026-11-10",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNd0xQc05NaURVR3BfOU5adlVRZzFhSC1KQmRwVVR1MVBnSFBvaDNMMFNpT1o5a0Vwdm40Y0hPM2tqOTBxYVV6UzY1cTZ1NEZzMW56OHMzTHppTnYxdG9QQ29sakpVbTdFazhMNEs0VGZibUxleU54empHSGxVSm52N1BxWWsySXJpUzNQUjRCT0xqX0dzTjV6OHdDdFRfeFRwbDZMZWhzLWVENXByMV9VeVFSZm1FOGtoV1NXVkU0Nm00RnBkWlVTTnd4UDVwV3VYQldBUGlSa2gyeDNYd0c1UWxrNm5zd9IB6wFBVV95cUxOT3NtS1k4dFBJaGxoT2UxUURUcG9oTnFrQ1dPR0Z2a1lmZDRvUXhwMlYzUUhZWGpWcWtLbEtmMHptSE8tRlc3NlpHUGp5WkdldTdLVGxOdm5XNVFhaDkxMndFcmN0ZVVyeHNvRWhack9hbkZBeGdfT3RUOVdEbHdHY0tmNV9DSlJybHR0ajZzRndObXdsTlpxMmE4amw4d042YS1GTFFVRDlFREViRmVrY0c2NzlvaTFyM0FWOWZEYmlRTUNGZHpFbUM1ZVVnUXdHcXBZZzVoeThQVTdTYUEzdC1qLWZwR0tqZ2JB?oc=5",
-      "summary": "Titular detectado automáticamente. Confirma su contenido y cualquier plazo en la fuente original."
-    },
-    {
-      "id": "eff4aa7d671b49a8f91c2dd2",
-      "title": "Una manifestación denunciará el problema de la vivienda en Sanse y Alcobendas por la Huelga General del 11N - Cadena SER",
-      "source": "Cadena SER",
-      "area": "Cerro del Baile",
-      "kind": "Noticia",
-      "date": "2026-11-10",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNVnBGZ08yVTlZZXl1dFV6WEZlbFY4RlVYU19zQWY1dE5aTVZOYW5VS19VYS1FQ2g4NmtUSEtUSzhLZjRIWEZsd2NNZ1hRa1dma1RPcFdHakgzMHdLMTNiOGZsUU9RM0dmUU1jODRLYlNDQkZXTUFPSU45M3Nack1uNWM2WkdCNXZmQkZEN01TR2Z0aFBXS3Q4cnF6ZVowS2dHYlVDMmM1bVdEMk56U1ZVbE9sbEFjN29DaUlhbi1meTJqMTN2cEI5SHZpazhWbGVCOVFGa1VkRF84dlBLeDA4b2hhaHpwZDQ5OTVqelo2enFXT1Uzck8zTHZB0gGOAkFVX3lxTE9wQW1nek1neVFnSGluU1lFdlBqNFZVemN4VFRsNVI1MldESUZTYUJINy1NZkhldEdfOF9tcU5sSF9iNC1lMF9FbmJ4NmR5N1AtM3NjNGJPZmhmSzV1bEJwZ0RELVp5ZGpKX1hLaUpFdDliR04zQ0pqb1p6UHhYRVVCcGZaVlNaX1hnYVY1blVxOFQ4VDA1WHFTZ0ppZE04ZWVDYS1hX3lYdmZVbTg5NkkyN1ZmaTlhYjVQVUl5NV9YUzBOaE92MkZabHZZOGJwZUhHaHNrRVlueXlGT09YNWU4R3d3WVlZOXJULVQ1LUx1SUpIQmxlNlNRcVdHZlFBVDN3ekJjek9YQV9vTjBKdw?oc=5",
-      "summary": "Titular detectado automáticamente. Confirma su contenido y cualquier plazo en la fuente original."
-    },
-    {
-      "id": "d6c35ad2ce75cfa4a3ae9e4c",
-      "title": "2.300 millones, 8.600 viviendas y dos macroparques: el megaproyecto que transformará Alcobendas - https://www.lamoraleja.com/",
-      "source": "https://www.lamoraleja.com/",
-      "area": "Valgrande",
-      "kind": "Noticia",
-      "date": "2026-11-10",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBHZkRKREJNTjV5LXR1Vjl0cVo4WUJ0bWhhZEEtLXVRa0xhekFNVk5DdmdKN3ozYmF3ZXJRRFpSX0swU2FaTTZpeTJFaVlGY1pNVVFHMHZ2WkZpeUtrRXpaOGRiWFhIUGVXRlh4TEpPRE1qY1ZnWS1GdGo3WTRNQQ?oc=5",
       "summary": "Titular detectado automáticamente. Confirma su contenido y cualquier plazo en la fuente original."
     }
   ],
