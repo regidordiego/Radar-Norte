@@ -1,6 +1,6 @@
 {
   "mode": "automatic",
-  "updated_at": "2026-12-17T13:03:39+00:00",
+  "updated_at": "2026-12-17T19:00:09+00:00",
   "items": [
     {
       "id": "3b8ff01fc5fb186526b59054",
@@ -20,6 +20,16 @@
       "kind": "Noticia",
       "date": "2026-12-17",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQN191MFVYeXJmMzV2cVMyVWp3V3dFRS1tRm13cUl6eHdTSHlJZTc2aERZOV9oaXdPMG5ienpRUy1GQUtjRGZEeFFwbDlhTFFCNnNuQU5jbEVvSlFXMlRicGI4czB4dm9KYTVmRUsxQTlVRmpWRXVFTmJxNHBobVFKeXZETkhyTHVPbXZEMHdjR1hCLVZJcVphRm45U2EtSENmMkJWcEUxZnJoM255UGhLOG1aTFYzaDF4dGgwVzcta2lqc0k?oc=5",
+      "summary": "Titular detectado automáticamente. Confirma su contenido y cualquier plazo en la fuente original."
+    },
+    {
+      "id": "d48f9c74c26ab90273ae0c13",
+      "title": "Autobús en Cerro del Baile y adopción de animales: lo que aprobó el Pleno de Sanse en diciembre - diariodesanse.com",
+      "source": "diariodesanse.com",
+      "area": "Cerro del Baile",
+      "kind": "Noticia",
+      "date": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOLTRjclFRYVB1Q0x2STNoTEF6NktiVGhFcXFyb3BVNmVsaHFKdXZibXQwYTBxWFU4T25wdVl1WFZBS3huT0xOVHBEODVCb25SekxMOW96bmM1aVlxR0xER3BBR0RXdUxGUFl0Y3dkbDZ3NURSYlFKdlJEUHJJMExBb1l6ZEw0c3JIdzg4Nm5KckpGcHRGUkEtY05MeVY0Qi11M3FDTEdIUlFERjNGb2hBUlVEa21DVG83VlhDQ2F2dmhYcWRadXNaa2xRakpTc0tzMnc?oc=5",
       "summary": "Titular detectado automáticamente. Confirma su contenido y cualquier plazo en la fuente original."
     },
     {
@@ -223,6 +233,6 @@
       "summary": "Titular detectado automáticamente. Confirma su contenido y cualquier plazo en la fuente original."
     }
   ],
-  "sources_ok": 9,
+  "sources_ok": 11,
   "sources_total": 12
 }
