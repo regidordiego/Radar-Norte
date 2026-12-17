@@ -1,7 +1,27 @@
 {
   "mode": "automatic",
-  "updated_at": "2026-12-16T17:13:52+00:00",
+  "updated_at": "2026-12-17T13:03:39+00:00",
   "items": [
+    {
+      "id": "3b8ff01fc5fb186526b59054",
+      "title": "Cambio detectado: Valgrande · web oficial",
+      "source": "Valgrande · web oficial",
+      "area": "Valgrande",
+      "kind": "Cambio de web",
+      "date": "2026-12-17",
+      "url": "https://valgrandealcobendas.es/",
+      "summary": "El contenido público de la página ha cambiado. No confirma nuevas plazas: revisa los detalles en la fuente."
+    },
+    {
+      "id": "e7819171146d64595105662e",
+      "title": "Sanse debe ser una gran ciudad en medio de la crisis de vivienda - Magazine SLV",
+      "source": "Magazine SLV",
+      "area": "Cerro del Baile",
+      "kind": "Noticia",
+      "date": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQN191MFVYeXJmMzV2cVMyVWp3V3dFRS1tRm13cUl6eHdTSHlJZTc2aERZOV9oaXdPMG5ienpRUy1GQUtjRGZEeFFwbDlhTFFCNnNuQU5jbEVvSlFXMlRicGI4czB4dm9KYTVmRUsxQTlVRmpWRXVFTmJxNHBobVFKeXZETkhyTHVPbXZEMHdjR1hCLVZJcVphRm45U2EtSENmMkJWcEUxZnJoM255UGhLOG1aTFYzaDF4dGgwVzcta2lqc0k?oc=5",
+      "summary": "Titular detectado automáticamente. Confirma su contenido y cualquier plazo en la fuente original."
+    },
     {
       "id": "44fcc664f3e8d560d2884602",
       "title": "Valgrande encara 2027 sin fecha para el inicio de las obras de sus 8.600 viviendas - La Mirada Norte",
@@ -51,16 +71,6 @@
       "date": "2026-12-10",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9DdFRmcDJXLUg2dENtOGpvYS0ySmhuSFBuak1ESTE1UDM3OVJmSmVzb3k3YVRRa0YxanhiTXpQdnNCWHNNYUUyd3VqYUhsWTgzZGx6ZXRoSFRHRi1SaURZMGlBR1RyWjY1SC00c0RzM3lTR254YzZ1Yw?oc=5",
       "summary": "Titular detectado automáticamente. Confirma su contenido y cualquier plazo en la fuente original."
-    },
-    {
-      "id": "32f917dd3c564be2646d919c",
-      "title": "Cambio detectado: Valgrande · web oficial",
-      "source": "Valgrande · web oficial",
-      "area": "Valgrande",
-      "kind": "Cambio de web",
-      "date": "2026-12-09",
-      "url": "https://valgrandealcobendas.es/",
-      "summary": "El contenido público de la página ha cambiado. No confirma nuevas plazas: revisa los detalles en la fuente."
     },
     {
       "id": "2b9979cf60f33f0bbf4fbef8",
@@ -211,58 +221,8 @@
       "date": "2026-11-19",
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQRTEtb25BSmR4aGs5Snl2ZGkzUFdzX0wybXhQUWcxbUxPR1JMNnFpNWl1ZDhLRFJyR21FeDRyNkVOWXI1N1FuWV9fMm5NUHNrZ0JoNDU3d3FJS1Y1U1pLTF9TaEp3RVQ1bW9YekhUVTFhNm5ncnB5TE1QUkdHLVJ3QkxDQ2xSY0RSb0JiMlF1cXFxS0dydF9Yam5ZSlJuSUdxb3ZSWEhJSmZRQ0hKS0FZRHlvcVZHTmRwQTZQNTFseXk0MEk3LVdxMmoyWmVyV1RxRnFpTXI1eEdNTllMLXhOODhSdEpRR3pJaDFhaFNXNFfSAfABQVVfeXFMUEUxLW9uQUpkeGhrOUp5dmRpM1BXc19MMm14UFFnMW1MT0dSTDZxaTVpdWQ4S0RSckdtRXg0cjZFTllyNTdRbllfXzJuTVBza2dCaDQ1N3dxSUtWNVNaS0xfU2hKd0VUNW1vWHpIVFUxYTZuZ3JweUxNUFJHRy1Sd0JMQ0NsUmNEUm9CYjJRdXFxcUtHcnRfWGpuWUpSbklHcW92UlhISUpmUUNISktBWUR5b3FWR05kcEE2UDUxbHl5NDBJNy1XcTJqMlplcldUcUZxaU1yNXhHTU5ZTC14Tjg4UnRKUUd6SWgxYWhTVzRX?oc=5",
       "summary": "Titular detectado automáticamente. Confirma su contenido y cualquier plazo en la fuente original."
-    },
-    {
-      "id": "e5b429f0bbbfdd17903a44f1",
-      "title": "Alcobendas: 41 viviendas protegidas en alquiler - Tribuna de la Moraleja",
-      "source": "Tribuna de la Moraleja",
-      "area": "Alcobendas",
-      "kind": "Noticia",
-      "date": "2026-11-18",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOalFlRERTT29tNTJnR283dW1RYlNhVkFKSC0tY0FneVU1Yk02eFFxcHZrY1E3ZE93dmVtTjFPdDRWTnNSNVppa201cEZNQjlOcDZ4V3FrVEsyaEdvS2ZzOG5qWkU2d05wNFBNYm44cmFUMk1CZmEzdHVtSDFONVpjd19MUE9GXzc4bEZta0NaalB4UnB3MW5sWmQxZEM?oc=5",
-      "summary": "Titular detectado automáticamente. Confirma su contenido y cualquier plazo en la fuente original."
-    },
-    {
-      "id": "4bcbfd4078dc4256051cf32e",
-      "title": "La Comunidad de Madrid construirá 676 viviendas de alquiler protegido en cuatro municipios - Madrid365",
-      "source": "Madrid365",
-      "area": "Valgrande",
-      "kind": "Noticia",
-      "date": "2026-11-18",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeFBlRWlnWDJpazNfeTFxTXpaay1EQXhod2F5SHg1Mkdtdy1MakcwcmloOEJDNGE0TXczLWpXYmZ3MTAzQ0dYbk14U0YwTTJTWG5YT2ZNLWZfdkdJOFowTjBTZDdJWjB6MFJ1ZS00SFV2QmxoWjJleVZ6TkhaS3VYTlYwVXpZcEswZmNKcUNhY21MbUZXMDZRVkx5ZkIxOHNRbDQzQkRJUjF1MXpjZkd0WGFCWENqaWFzSGVVQVhCUUwyRVQxcUdkeXVVck1WbFpZVkHSAdcBQVVfeXFMTlZiWEZENHc2M29oZTNNYVFPbDN2VFA1N0E4RXVaTVZlOVFkcUFQUVF6bXkzT1RwZjZpcWNBNzk5cndlTGtDdk5ZOXFfZGYyN1d2eS0tTWNVR3ZhR1dmUFdvUy11aDBwcFl5V2FkMUdPeHpHSTQ5WndmNWhJQTJXc19TSk5vVmpELUlwX28yeHBMWWF0N0tLNk9PV0ZFcUE5Wkdxc3UxLThsZnE5VlhHcTJmeTFrVTNKMXJOMzJjVHg3SjY3TVdPWGNCRUphU0xQaWhJM2I0MVE?oc=5",
-      "summary": "Titular detectado automáticamente. Confirma su contenido y cualquier plazo en la fuente original."
-    },
-    {
-      "id": "0578bd20b160567583da23a2",
-      "title": "Alcobendas aprueba un presupuesto de 229,5 millones para 2027 - Tribuna de la Moraleja",
-      "source": "Tribuna de la Moraleja",
-      "area": "Valgrande",
-      "kind": "Noticia",
-      "date": "2026-11-18",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbHVPM2JDVDZ1WlMtNS1yOGdhLXMtd0o2QjZMMmpNUmNuVTIyTHgxNVJxSW1PVmJza1RHaFNsUldfODBHcWVNRDNmdXhJMU9lYnRuQnU1SVIxdXNMR2hxa2VLR0wzQlpTRVdTTEQxWTVpMzdsQ3Btcm0zOUl3cFRhODI5eDhQdXJRMk10dWJHc2s4QQ?oc=5",
-      "summary": "Titular detectado automáticamente. Confirma su contenido y cualquier plazo en la fuente original."
-    },
-    {
-      "id": "8febb7d6d2242e3a5f748f7a",
-      "title": "¿Cómo serán las 39 viviendas públicas en alquiler de la calle Diego Salmerón de Alcobendas? - Cronica Norte",
-      "source": "Cronica Norte",
-      "area": "Alcobendas",
-      "kind": "Noticia",
-      "date": "2026-11-18",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9BSnRpX19kV0duSnctMDN1c01DUTYydzhTa1ZfQVk4b2g0dThEN2NnQVpIM1I1b3NhS25XeERlUWdaS2wyRTAwLTd3ZG5qLV9ZdG5oRS1Ld1dKcTFVZDlKRGl3YWVxaE5UNXBVOElIS2jSAXZBVV95cUxQSDJISldMVGZoLW1Yajg1dHZ2a25iTjVFNDRjWHk5UFhiSnRLWXV5QTEycjVqdGtnZklzbUlwZXBtSGpZUDZWUk4wTVRiS2lSSEhrR3laM0M1WkFnWExnSGpYM0hIT3kyNmdmZEFCQXVSbmNpTzFn?oc=5",
-      "summary": "Titular detectado automáticamente. Confirma su contenido y cualquier plazo en la fuente original."
-    },
-    {
-      "id": "57d5f03859dc70f5d647e275",
-      "title": "Alcobendas prepara 41 nuevas viviendas de alquiler protegido: dónde estarán y cómo serán los pisos - Tribuna de la Moraleja",
-      "source": "Tribuna de la Moraleja",
-      "area": "Alcobendas",
-      "kind": "Noticia",
-      "date": "2026-11-18",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOalFlRERTT29tNTJnR283dW1RYlNhVkFKSC0tY0FneVU1Yk02eFFxcHZrY1E3ZE93dmVtTjFPdDRWTnNSNVppa201cEZNQjlOcDZ4V3FrVEsyaEdvS2ZzOG5qWkU2d05wNFBNYm44cmFUMk1CZmEzdHVtSDFONVpjd19MUE9GXzc4bEZta0NaalB4UnB3MW5sWmQxZEM?oc=5",
-      "summary": "Titular detectado automáticamente. Confirma su contenido y cualquier plazo en la fuente original."
     }
   ],
-  "sources_ok": 11,
+  "sources_ok": 9,
   "sources_total": 12
 }
