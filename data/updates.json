@@ -1,6 +1,6 @@
 {
   "mode": "automatic",
-  "updated_at": "2026-12-18T12:44:56+00:00",
+  "updated_at": "2026-12-18T18:54:23+00:00",
   "items": [
     {
       "id": "40993f737aa8c0cd1e6e3a95",
@@ -11,6 +11,16 @@
       "date": "2026-12-18",
       "url": "https://emvialsa.org/",
       "summary": "El contenido público de la página ha cambiado. No confirma nuevas plazas: revisa los detalles en la fuente."
+    },
+    {
+      "id": "77c547a523d66d7274352c2d",
+      "title": "El precio de la vivienda es el talón de Aquiles de una Alcobendas llena de inversiones - Magazine SLV",
+      "source": "Magazine SLV",
+      "area": "Valgrande",
+      "kind": "Noticia",
+      "date": "2026-12-18",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOU19YNm5weW5PMkFjcWh6dUxWSTFNZno4S2xta2Zab0plei1NeHVwWWlIdEdQdXI2M1FWZnpjLTVrR0hmYVVELWY5dlZ1VUpsWnlPUUY5Q2VKOWZGaG5FRUVndGk3V1VSSVYyeVlfNHV0dlJBWk4ydVY5YlhWUkhUdW5td3JmX1VJb0dRZDZHcXhHWFlKWkp6Wm9RR3NZYTJZWjUyd0N0SGJ0NUhDb3VqaW5rVTJtZmM1aFJRaFVhSzkza2R4M1c3NWxFNA?oc=5",
+      "summary": "Titular detectado automáticamente. Confirma su contenido y cualquier plazo en la fuente original."
     },
     {
       "id": "3b8ff01fc5fb186526b59054",
@@ -193,6 +203,6 @@
       "summary": "Titular detectado automáticamente. Confirma su contenido y cualquier plazo en la fuente original."
     }
   ],
-  "sources_ok": 8,
+  "sources_ok": 11,
   "sources_total": 12
 }
