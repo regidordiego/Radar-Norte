@@ -1,7 +1,17 @@
 {
   "mode": "automatic",
-  "updated_at": "2026-12-19T18:25:25+00:00",
+  "updated_at": "2026-12-20T12:15:29+00:00",
   "items": [
+    {
+      "id": "3b8ff01fc5fb186526b59054",
+      "title": "Cambio detectado: Valgrande · web oficial",
+      "source": "Valgrande · web oficial",
+      "area": "Valgrande",
+      "kind": "Cambio de web",
+      "date": "2026-12-20",
+      "url": "https://valgrandealcobendas.es/",
+      "summary": "El contenido público de la página ha cambiado. No confirma nuevas plazas: revisa los detalles en la fuente."
+    },
     {
       "id": "40993f737aa8c0cd1e6e3a95",
       "title": "Cambio detectado: EMVIALSA · noticias",
@@ -21,16 +31,6 @@
       "date": "2026-12-18",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOU19YNm5weW5PMkFjcWh6dUxWSTFNZno4S2xta2Zab0plei1NeHVwWWlIdEdQdXI2M1FWZnpjLTVrR0hmYVVELWY5dlZ1VUpsWnlPUUY5Q2VKOWZGaG5FRUVndGk3V1VSSVYyeVlfNHV0dlJBWk4ydVY5YlhWUkhUdW5td3JmX1VJb0dRZDZHcXhHWFlKWkp6Wm9RR3NZYTJZWjUyd0N0SGJ0NUhDb3VqaW5rVTJtZmM1aFJRaFVhSzkza2R4M1c3NWxFNA?oc=5",
       "summary": "Titular detectado automáticamente. Confirma su contenido y cualquier plazo en la fuente original."
-    },
-    {
-      "id": "3b8ff01fc5fb186526b59054",
-      "title": "Cambio detectado: Valgrande · web oficial",
-      "source": "Valgrande · web oficial",
-      "area": "Valgrande",
-      "kind": "Cambio de web",
-      "date": "2026-12-17",
-      "url": "https://valgrandealcobendas.es/",
-      "summary": "El contenido público de la página ha cambiado. No confirma nuevas plazas: revisa los detalles en la fuente."
     },
     {
       "id": "e7819171146d64595105662e",
@@ -171,28 +171,8 @@
       "date": "2026-11-24",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ0ItM3BUUUNHUGJRQ0ZMU3lLTzJYbTh2TnFDejJwSkNiWTEtcnB4LVQyUjZiVjRQWURaejdYbm1LdDRnZk00VEk4RkpFOWM3aW1JdGhMVVhyVTc3TF93dnpSYkZ1eGtWaC1vVmlkc19jak1fUUsxSjFyQ1R5WWtqeDVueEZhVFVYenJzN1NlT0lfbS1BNnk1TkV0c0RodGRXYVhNcXdSVFQwaGNkZ252TGFhb2tHZ9IBuwFBVV95cUxQdjNVZkxCVzN2YzY2TFNrYVpKOFVnNlhDU0NpdDZPX0wyMG10dVBCUGo5RmVvdU9SdXlVTFJ3bG9iaDFnZHJpbGRIR0s4LXZ0WjloSEtDY0kxMXd4elU2alhFTS1TWDFYeFhXY3Z2eUtReTFXT1ZkVVBIUU0xcUN1Znl1NlR5cVlkbUZvdDRSemxJQWh4VkJZalo1ZzF0SGlWeVVEekNHaXVWUWdCdHVGeURVczZhWDJKVEQ0?oc=5",
       "summary": "Titular detectado automáticamente. Confirma su contenido y cualquier plazo en la fuente original."
-    },
-    {
-      "id": "c8b47ac9796ac04b01119b49",
-      "title": "El TSJM tumba el primer intento de construir en una parcela de Los Carriles de Alcobendas - MONCLOA.COM",
-      "source": "MONCLOA.COM",
-      "area": "Valgrande",
-      "kind": "Noticia",
-      "date": "2026-11-21",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YaEVtd2tCYVVCUVRTX2xCLUFmcFdEcDRJeUp1aFdQTnhrTUlFOUN4SHRjMTl0YnFSZUJiZ2NrSF9reUdIZmtEeXFXU19Ca2tCR1NBR1NndHdYSWhXaFE3QmJqYWFtc0ZwTkU3Z1ZLZzdoUTFfeEw2VA?oc=5",
-      "summary": "Titular detectado automáticamente. Confirma su contenido y cualquier plazo en la fuente original."
-    },
-    {
-      "id": "39a808aff58dd7d38201f60c",
-      "title": "39 viviendas públicas de alquiler en Alcobendas ya tienen pliego: lo que aún falta es lo importante - https://www.lamoraleja.com/",
-      "source": "https://www.lamoraleja.com/",
-      "area": "Alcobendas",
-      "kind": "Noticia",
-      "date": "2026-11-21",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNV25zTXJ0WWFpLTdUY0ViWGFKOGRFVVV6ZF91c250aW9QNWZKbWdneEFoTmRsazZMU2pjV1BKUVhxQm11MkFQOE01WHc1Z3RfeURvRGZkM2FyYzZ2eHNfMUZ3Y0cxUVlrTzNPYTJ3SDNMMThQUVg1VERYTnJVMGp6RTJJVQ?oc=5",
-      "summary": "Titular detectado automáticamente. Confirma su contenido y cualquier plazo en la fuente original."
     }
   ],
-  "sources_ok": 11,
+  "sources_ok": 9,
   "sources_total": 12
 }
