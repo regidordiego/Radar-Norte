@@ -1,6 +1,6 @@
 {
   "mode": "automatic",
-  "updated_at": "2026-12-20T12:15:29+00:00",
+  "updated_at": "2026-12-20T18:22:01+00:00",
   "items": [
     {
       "id": "3b8ff01fc5fb186526b59054",
@@ -13,14 +13,34 @@
       "summary": "El contenido público de la página ha cambiado. No confirma nuevas plazas: revisa los detalles en la fuente."
     },
     {
-      "id": "40993f737aa8c0cd1e6e3a95",
+      "id": "446a0a8189223035e3445dde",
       "title": "Cambio detectado: EMVIALSA · noticias",
       "source": "EMVIALSA · noticias",
       "area": "Alcobendas",
       "kind": "Cambio de web",
-      "date": "2026-12-18",
+      "date": "2026-12-20",
       "url": "https://emvialsa.org/",
       "summary": "El contenido público de la página ha cambiado. No confirma nuevas plazas: revisa los detalles en la fuente."
+    },
+    {
+      "id": "d961d53e410dd7d7ff84d043",
+      "title": "Así serán las 3.664 viviendas de Cerro del Baile en San Sebastián de los Reyes - La Mirada Norte",
+      "source": "La Mirada Norte",
+      "area": "Cerro del Baile",
+      "kind": "Noticia",
+      "date": "2026-12-20",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeFFjOEVwY2N2RkJvc0lheV92REl2Z1RHNnJaQmdGRnRYbHhYZllwMjFmb0xEQnV1U1ZNSXZsU042dUdTamRYV0FpOGJhSHR5YTJYR0JDeGstaWhZcjl3STBFdnk0NzlsSm5BcGNhS0Y5LTRtV0xzVXNrU1RuRGFsMm1QbG81eGR4R2ViQnVVajQyVmFSeTRsd0llWXJGbmVGbnN2WGR5R3dteC1S?oc=5",
+      "summary": "Titular detectado automáticamente. Confirma su contenido y cualquier plazo en la fuente original."
+    },
+    {
+      "id": "a4d0dc8f42906481d1e569cb",
+      "title": "Feliz Navidad y próspero año 2027… la carta del director de La Mirada Norte - La Mirada Norte",
+      "source": "La Mirada Norte",
+      "area": "Cerro del Baile",
+      "kind": "Noticia",
+      "date": "2026-12-20",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbXNTdGE2Q1pDdzIyNkFYNTlTYUpyS09VUHFsYWtPd1FrTFAwZk1EcEYxNi1fRFE3TDdsYlFES1hyb21QT25nakRKSkZ6aW9YYXBER1ZKWk5vR2w4aWNMR0poVXRwV19NWDh2MjVUanlncEtLc0hCajdBVkVSVlhoS05vNE9OYkI4MlRWRDNoendYQTljcDROcUUyMzZFd014bmo2eTh3UQ?oc=5",
+      "summary": "Titular detectado automáticamente. Confirma su contenido y cualquier plazo en la fuente original."
     },
     {
       "id": "77c547a523d66d7274352c2d",
@@ -173,6 +193,6 @@
       "summary": "Titular detectado automáticamente. Confirma su contenido y cualquier plazo en la fuente original."
     }
   ],
-  "sources_ok": 9,
+  "sources_ok": 11,
   "sources_total": 12
 }
