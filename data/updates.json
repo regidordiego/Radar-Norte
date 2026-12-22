@@ -1,7 +1,17 @@
 {
   "mode": "automatic",
-  "updated_at": "2026-12-21T15:19:43+00:00",
+  "updated_at": "2026-12-22T13:59:36+00:00",
   "items": [
+    {
+      "id": "ee639b4d63d2e924626b3d75",
+      "title": "Grupo Delta y Grupo Pinilla desarrollan una promoción de 53 viviendas en Santa Eugenia (Madrid) - Comunicae",
+      "source": "Comunicae",
+      "area": "Valgrande",
+      "kind": "Noticia",
+      "date": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPY21SSzlCZ3BCVGtDeEhrUmxhd1RPMS10bk55NnVxN1VxeVlGOVZrTFE1RUpma19IQVBtZzlGbTNwVDFDMU8wSlpGR0FINGlMYldzZmJxTWN0Q1AwZ01vTU9zR1FtcnUyTjJIRjgydUVPWjc2eTYzZmxLWnk4ZkRkNFhfbm5tR0U?oc=5",
+      "summary": "Titular detectado automáticamente. Confirma su contenido y cualquier plazo en la fuente original."
+    },
     {
       "id": "3b8ff01fc5fb186526b59054",
       "title": "Cambio detectado: Valgrande · web oficial",
@@ -40,6 +50,16 @@
       "kind": "Noticia",
       "date": "2026-12-20",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbXNTdGE2Q1pDdzIyNkFYNTlTYUpyS09VUHFsYWtPd1FrTFAwZk1EcEYxNi1fRFE3TDdsYlFES1hyb21QT25nakRKSkZ6aW9YYXBER1ZKWk5vR2w4aWNMR0poVXRwV19NWDh2MjVUanlncEtLc0hCajdBVkVSVlhoS05vNE9OYkI4MlRWRDNoendYQTljcDROcUUyMzZFd014bmo2eTh3UQ?oc=5",
+      "summary": "Titular detectado automáticamente. Confirma su contenido y cualquier plazo en la fuente original."
+    },
+    {
+      "id": "3657785cfce5a6d4f412a241",
+      "title": "Las Multas por acceder a La Moraleja se van de «vacaciones» de Navidad - La Mirada Norte",
+      "source": "La Mirada Norte",
+      "area": "Cerro del Baile",
+      "kind": "Noticia",
+      "date": "2026-12-20",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZ0RPTHlqZ254bk9tVW44VmZtWlQ0SFNkWW9JeEpoXzhXbUZwOTBtb0lKZFBIUzRmNDFuZldFejFaY2RZVlh3QmNWUmVRVDdkdVUza0k0MjlmdGJhbTdOVHE5c0Fzc1AtR0lqRFZFa0RsT2RQNDZPNEhYcnkxdFRaVVNkTnZzMkhjVjd2eXRGS2FiajgxNEZ2aGIwdFJBbkk?oc=5",
       "summary": "Titular detectado automáticamente. Confirma su contenido y cualquier plazo en la fuente original."
     },
     {
@@ -193,6 +213,6 @@
       "summary": "Titular detectado automáticamente. Confirma su contenido y cualquier plazo en la fuente original."
     }
   ],
-  "sources_ok": 10,
+  "sources_ok": 11,
   "sources_total": 12
 }
