@@ -1,7 +1,37 @@
 {
   "mode": "automatic",
-  "updated_at": "2026-12-22T20:25:29+00:00",
+  "updated_at": "2026-12-23T13:48:35+00:00",
   "items": [
+    {
+      "id": "3b8ff01fc5fb186526b59054",
+      "title": "Cambio detectado: Valgrande · web oficial",
+      "source": "Valgrande · web oficial",
+      "area": "Valgrande",
+      "kind": "Cambio de web",
+      "date": "2026-12-23",
+      "url": "https://valgrandealcobendas.es/",
+      "summary": "El contenido público de la página ha cambiado. No confirma nuevas plazas: revisa los detalles en la fuente."
+    },
+    {
+      "id": "4c9772646a778ee8a5b64143",
+      "title": "Cambio detectado: EMVIALSA · convocatorias",
+      "source": "EMVIALSA · convocatorias",
+      "area": "Alcobendas",
+      "kind": "Cambio de web",
+      "date": "2026-12-23",
+      "url": "https://emvialsa.org/acceso-a-la-vivienda/inscripciones",
+      "summary": "El contenido público de la página ha cambiado. No confirma nuevas plazas: revisa los detalles en la fuente."
+    },
+    {
+      "id": "4e7db9c71f81cdd8de3408c0",
+      "title": "Cambio detectado: EMVIALSA · noticias",
+      "source": "EMVIALSA · noticias",
+      "area": "Alcobendas",
+      "kind": "Cambio de web",
+      "date": "2026-12-23",
+      "url": "https://emvialsa.org/",
+      "summary": "El contenido público de la página ha cambiado. No confirma nuevas plazas: revisa los detalles en la fuente."
+    },
     {
       "id": "ee639b4d63d2e924626b3d75",
       "title": "Grupo Delta y Grupo Pinilla desarrollan una promoción de 53 viviendas en Santa Eugenia (Madrid) - Comunicae",
@@ -11,26 +41,6 @@
       "date": "2026-12-21",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPY21SSzlCZ3BCVGtDeEhrUmxhd1RPMS10bk55NnVxN1VxeVlGOVZrTFE1RUpma19IQVBtZzlGbTNwVDFDMU8wSlpGR0FINGlMYldzZmJxTWN0Q1AwZ01vTU9zR1FtcnUyTjJIRjgydUVPWjc2eTYzZmxLWnk4ZkRkNFhfbm5tR0U?oc=5",
       "summary": "Titular detectado automáticamente. Confirma su contenido y cualquier plazo en la fuente original."
-    },
-    {
-      "id": "3b8ff01fc5fb186526b59054",
-      "title": "Cambio detectado: Valgrande · web oficial",
-      "source": "Valgrande · web oficial",
-      "area": "Valgrande",
-      "kind": "Cambio de web",
-      "date": "2026-12-20",
-      "url": "https://valgrandealcobendas.es/",
-      "summary": "El contenido público de la página ha cambiado. No confirma nuevas plazas: revisa los detalles en la fuente."
-    },
-    {
-      "id": "446a0a8189223035e3445dde",
-      "title": "Cambio detectado: EMVIALSA · noticias",
-      "source": "EMVIALSA · noticias",
-      "area": "Alcobendas",
-      "kind": "Cambio de web",
-      "date": "2026-12-20",
-      "url": "https://emvialsa.org/",
-      "summary": "El contenido público de la página ha cambiado. No confirma nuevas plazas: revisa los detalles en la fuente."
     },
     {
       "id": "d961d53e410dd7d7ff84d043",
@@ -183,16 +193,6 @@
       "summary": "Titular detectado automáticamente. Confirma su contenido y cualquier plazo en la fuente original."
     },
     {
-      "id": "47d4cf25026ea62623764900",
-      "title": "Cambio detectado: EMVIALSA · convocatorias",
-      "source": "EMVIALSA · convocatorias",
-      "area": "Alcobendas",
-      "kind": "Cambio de web",
-      "date": "2026-11-30",
-      "url": "https://emvialsa.org/acceso-a-la-vivienda/inscripciones",
-      "summary": "El contenido público de la página ha cambiado. No confirma nuevas plazas: revisa los detalles en la fuente."
-    },
-    {
       "id": "fafda39a3f96e577f4a165f3",
       "title": "Avanza la construcción de 7.138 viviendas en ‘Madrid Nuevo Norte’ - Cadena SER",
       "source": "Cadena SER",
@@ -200,16 +200,6 @@
       "kind": "Noticia",
       "date": "2026-11-27",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNLXNKQVNZdUp6d0diNEFLWWVhcFdwWnhtUFJINXY4aXMyb0V0U09mXzJUcXhvY2NfU3cwTFlOMzZTY3hFd2JkTXJscG9tVVFSczIwLWxfWEI1ZF9iVTdLX3hoRFVTaG5idWR5UEhYUEtGNUdQLWRXWkdGazNzanhYVkRMcG9qQ1l0NHJvSlJUN0c2NGZzazlNcG1IMDZVTkkyTDRXellSLUFMb1YxUnZPYVJjS3VrVFQ0dHFheXpn0gHSAUFVX3lxTE5PUW9UbFByUTBwNGs1YmxNUEUtRVlSa3pkQk1oMWR0YmFiWG9Delo3RkFiRG1DZzA2aUJvQW5nTHFndUJPMDRMNGFxYW5mdHNkQXlTN09ySEp4dU5fMmFVQ29DQVBONHdDZzU0UXZPck9sVm9RUUFiZGhXTmw1a2czckdCaVVRQ1JJeFZOby14S1VJOGJFeDRwZm9BaU9jVWVLc3FEUDZXRkZ5SEg2OGEyYmd0T0w1Z05tSHdIRnBJajN5cjIzclhkazV5cS1yVmJNQQ?oc=5",
-      "summary": "Titular detectado automáticamente. Confirma su contenido y cualquier plazo en la fuente original."
-    },
-    {
-      "id": "0ddb9164e8e2b2cc673dbb2f",
-      "title": "Madrid levantará las primeras 13.371 viviendas de Valdecarros en 2027 - Madrid365",
-      "source": "Madrid365",
-      "area": "Valgrande",
-      "kind": "Noticia",
-      "date": "2026-11-24",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ0ItM3BUUUNHUGJRQ0ZMU3lLTzJYbTh2TnFDejJwSkNiWTEtcnB4LVQyUjZiVjRQWURaejdYbm1LdDRnZk00VEk4RkpFOWM3aW1JdGhMVVhyVTc3TF93dnpSYkZ1eGtWaC1vVmlkc19jak1fUUsxSjFyQ1R5WWtqeDVueEZhVFVYenJzN1NlT0lfbS1BNnk1TkV0c0RodGRXYVhNcXdSVFQwaGNkZ252TGFhb2tHZ9IBuwFBVV95cUxQdjNVZkxCVzN2YzY2TFNrYVpKOFVnNlhDU0NpdDZPX0wyMG10dVBCUGo5RmVvdU9SdXlVTFJ3bG9iaDFnZHJpbGRIR0s4LXZ0WjloSEtDY0kxMXd4elU2alhFTS1TWDFYeFhXY3Z2eUtReTFXT1ZkVVBIUU0xcUN1Znl1NlR5cVlkbUZvdDRSemxJQWh4VkJZalo1ZzF0SGlWeVVEekNHaXVWUWdCdHVGeURVczZhWDJKVEQ0?oc=5",
       "summary": "Titular detectado automáticamente. Confirma su contenido y cualquier plazo en la fuente original."
     }
   ],
