@@ -1,7 +1,27 @@
 {
   "mode": "automatic",
-  "updated_at": "2026-12-29T14:59:44+00:00",
+  "updated_at": "2026-12-30T14:18:56+00:00",
   "items": [
+    {
+      "id": "2033aaee244fa1f76a0d1664",
+      "title": "Lucía Fernández insiste en que su sitio está en San Sebastián de los Reyes y que será candidata a la alcaldía - Cadena SER",
+      "source": "Cadena SER",
+      "area": "Cerro del Baile",
+      "kind": "Noticia",
+      "date": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPMWllVWpuN05ueWZpNGR5bkFHdW1pcHE0R2VLN2cxU1ZMR1NISjRmTlc5UjlEM1hYUERaaEVaQ3EzbG5ZNmozVGdsWXZPbDZMNE9wUy1hdE43bUdXNmZ3c2xXeU5GS2lvbjQ2OVpuVElnZnBjaW4tOHF1UDZMdl9SUkkydmxIQ0lwNEJIWlA2QnBLZ2xxUmhraHlydUdBeXQzLVh0UWFUZThUdVdzUDlmWElod0x2UUFYT2ROT3o2LWZkNGE0cVU4eVhvSzhMM3A5N3dLSDZZVm42TE5BUnY0WjZSNkdZTnF4RUFlU1ZtZlQzaUNvWkNuYzdjUznSAZACQVVfeXFMTXVHX1Jnamd6SThvaUxESWVVVWZPNy1rVGFmTjhaTDktT0RsVXFaTnhCWE5UeHZFNHItUkhNQ1pfeHBScWh2dVlKS0pITi1qQmZnZzNqY1BmOE5NMlJCVkFkZzlZeUNia3dvc0NIX0tHR3Jnck92dzNjSGZEeGpEUXpFekJoZDhOekV0RnV0V0UwZ21uOUptMkxsTDNrdHU1aXZ5dnVPWFI2MnRBSTZsZDdodmNDSUl6NEFZdUxJc0c4eWpyOENvZmtvZEhoMHFUS0FqU3lrcE10OXFyYk52UnBIbVlPSmM2V2syeFNoRndlcm1aUWs0NVB1VmgzN2plLXp1djVmX19hbThIMVhkc3A?oc=5",
+      "summary": "Titular detectado automáticamente. Confirma su contenido y cualquier plazo en la fuente original."
+    },
+    {
+      "id": "4829a9bae85c1acd7ef6328f",
+      "title": "La transformación del Parque de La Marina en un gran bosque urbano se retrasa a 2027 - diariodesanse.com",
+      "source": "diariodesanse.com",
+      "area": "Cerro del Baile",
+      "kind": "Noticia",
+      "date": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRWVLUGdJcjdRcUphT0E2TFBWeTZpYmZnZEVFZVJOUDNmYXFuOXAxV1liZTZtQmh5eGt6QS02M1ZQTWpjeUZKb205blF2NjZOeDFnU3lNTHdyZFJ4eC1HeUh3VVpqMzZFcURud21xNlBEOXMyMFBBYkh3SklaUm1pcUliS0JYWjYyNGk1TjRRTjJiMndHdjRvXzJQckNTa0hONk1xdmIzbm9SdnIzTnppYkVvUnpKQlgwUlNWSHVmYkdWV2pv?oc=5",
+      "summary": "Titular detectado automáticamente. Confirma su contenido y cualquier plazo en la fuente original."
+    },
     {
       "id": "3b8ff01fc5fb186526b59054",
       "title": "Cambio detectado: Valgrande · web oficial",
@@ -213,6 +233,6 @@
       "summary": "Titular detectado automáticamente. Confirma su contenido y cualquier plazo en la fuente original."
     }
   ],
-  "sources_ok": 10,
+  "sources_ok": 11,
   "sources_total": 12
 }
